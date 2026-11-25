@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or taxonomy, please cite it as below."
+title: "Interactive Fiction & AI Story Apps Benchmark Dataset (2026): Time-to-First-Story, Free-Tier Wall, and 15-Turn Context Memory Evaluation"
+version: "1.0.0"
+date-released: "2026-11-25"
+url: "https://www.ouba.art/i-tested-ai-story-apps"
+repository-code: "https://www.ouba.art/"
+license: CC-BY-4.0
+authors:
+  - name: "Ouba Studio Research Team"
+    email: "team@ouba.art"
+    website: "https://www.ouba.art/"
+keywords:
+  - interactive fiction
+  - AI story apps
+  - LLM context memory
+  - romance interactive fiction
+  - benchmark dataset

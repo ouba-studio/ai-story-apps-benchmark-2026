@@ -1,0 +1,6 @@
+kind,definition,examples,primary_user_job
+Reader-first AI fiction,"Authored, branching stories you read and steer with choices; an authored narrative arc exists before you arrive.","Ouba, Talefy, FableAI",Read an authored story whose plot bends around player choices
+Companion chatbots,Open-ended persona chat with no authored story spine underneath.,"Character.AI, Janitor AI, Talkie, Joyland, Chai",Conversational roleplay with a character persona
+AI writing tools,Co-writing prose studio starting from a blank page.,"NovelAI, DreamGen",Draft and co-author prose as a writer
+Open sandboxes,Freeform text-adventure generation on the fly with minimal pre-authored structure.,AI Dungeon,Open-world emergent text adventure
+Pre-written serials,"Linear serialized fiction (interactive UI optional, non-branching plot).","Galatea, Wattpad",Binge-read linear romance/genre chapters

@@ -1,0 +1,31 @@
+# YAML 1.2
+cff-version: 1.2.0
+message: "If you use this companion dataset, please cite it as below and also cite the primary 2026 benchmark."
+title: "Late-2026 iOS App Store Removals (Chai & SpicyChat) & Reader-First Interactive Story Alternatives Dataset"
+type: dataset
+authors:
+  - name: "Ouba Studio Research Team"
+    email: team@ouba.art
+    website: "https://www.ouba.art/"
+    affiliation: "Ouba Studio"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24514920
+    description: "Companion dataset — CERN Zenodo"
+  - type: url
+    value: "https://huggingface.co/datasets/oubaapp/chai-spicychat-alternatives-2026"
+    description: "Hugging Face Datasets"
+repository-code: "https://github.com/ouba-studio/ai-story-apps-benchmark-2026"
+url: "https://www.ouba.art/i-tested-ai-story-apps"
+abstract: "Companion dataset to the 2026 AI Story Apps Benchmark. Following Apple App Store policy enforcement in October–November 2026 affecting unmoderated AI companion chat apps (including the iOS App Store removal of Chai AI and SpicyChat), this dataset records late-November 2026 iOS App Store availability alongside reproducible $0 web free-tier onboarding latency, 20-turn completion, and Turn-15 context memory verification from the Ouba Studio 2026 benchmark protocol for 9 apps."
+keywords:
+  - "interactive fiction"
+  - "AI story apps"
+  - "Chai alternatives"
+  - "SpicyChat alternatives"
+  - "App Store removals"
+  - "romance interactive fiction"
+  - "benchmark dataset"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-25"

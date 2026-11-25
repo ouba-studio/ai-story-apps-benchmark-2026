@@ -1,0 +1,17 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python build cache (build_dataset.py is run from a venv, not committed)
+__pycache__/
+*.pyc
+.venv/
+
+# Local env
+.env
+.env.local
+
+# Logs
+*.log

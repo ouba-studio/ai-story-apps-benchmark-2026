@@ -1,0 +1,92 @@
+{
+  "name": "ai-story-apps-benchmark-2026",
+  "title": "Interactive Fiction & AI Story Apps Benchmark Dataset (2026) — repository bundle",
+  "description": "Repository-level Frictionless Data Package descriptor bundling two CC-BY-4.0 datasets by Ouba Studio: (1) the primary single-day stopwatch benchmark of 10 AI story / interactive fiction / companion apps (evaluation date 2026-11-15) covering onboarding latency, free-tier walls, ad load, reply latency, and a 15-turn context-memory probe; and (2) the late-2026 companion dataset tracking iOS App Store removals of Chai AI and SpicyChat alongside reproducible $0 web free-tier availability for reader-first alternatives (dataset date 2026-11-25).",
+  "version": "1.0.0",
+  "homepage": "https://www.ouba.art/i-tested-ai-story-apps",
+  "repository": "https://github.com/ouba-studio/ai-story-apps-benchmark-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "keywords": [
+    "interactive fiction",
+    "AI story apps",
+    "LLM memory benchmark",
+    "reader-first fiction",
+    "companion chatbots",
+    "free-tier paywalls",
+    "App Store removals",
+    "Chai alternatives",
+    "Ouba",
+    "Character.AI",
+    "AI Dungeon"
+  ],
+  "contributors": [
+    {
+      "title": "Ouba Studio Research Team",
+      "email": "team@ouba.art",
+      "role": "author",
+      "path": "https://www.ouba.art/"
+    }
+  ],
+  "identifiers": [
+    { "identifier": "https://doi.org/10.5281/zenodo.24511974", "description": "Primary dataset — CERN Zenodo" },
+    { "identifier": "https://doi.org/10.7910/DVN/YEBHQR", "description": "Harvard Dataverse" },
+    { "identifier": "https://doi.org/10.6084/m9.figshare.35110510.v1", "description": "Figshare" },
+    { "identifier": "https://doi.org/10.5281/zenodo.24514920", "description": "Late-2026 exodus companion dataset — CERN Zenodo" }
+  ],
+  "resources": [
+    {
+      "name": "benchmark_results_2026_11_15",
+      "path": "data/primary-10-app/benchmark_results_2026_11_15.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Evaluation matrix: 10 apps × 13 columns (latency, walls, memory probe, ads, pricing)."
+    },
+    {
+      "name": "taxonomy_ai_story_apps_2026",
+      "path": "data/primary-10-app/taxonomy_ai_story_apps_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Five-category consumer AI fiction taxonomy (kind, definition, examples, primary user job)."
+    },
+    {
+      "name": "benchmark_results_json",
+      "path": "data/primary-10-app/benchmark_results_2026_11_15.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Structured payload with protocol metadata, taxonomy, and per-app results."
+    },
+    {
+      "name": "ios_web_interactive_story_alternatives_late_2026",
+      "path": "data/late-2026-exodus/ios_web_interactive_story_alternatives_late_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Late-November 2026 iOS App Store status plus web free-tier latency, turns, and turn-15 recall for 9 apps."
+    },
+    {
+      "name": "technical_report_pdf",
+      "path": "data/primary-10-app/ai-story-apps-benchmark-2026.pdf",
+      "format": "pdf",
+      "mediatype": "application/pdf",
+      "description": "Full technical report with methodology, taxonomy, tables, and qualitative notes."
+    },
+    {
+      "name": "landscape_deck_pdf",
+      "path": "data/primary-10-app/ai-story-apps-2026-landscape-deck.pdf",
+      "format": "pdf",
+      "mediatype": "application/pdf",
+      "description": "Visual executive summary deck."
+    }
+  ],
+  "sources": [
+    { "title": "I Tested the AI Story Apps (2026) — canonical web report", "path": "https://www.ouba.art/i-tested-ai-story-apps" },
+    { "title": "Interactive benchmark site", "path": "https://ai-story-benchmark-2026.vercel.app/" },
+    { "title": "Hugging Face Datasets (primary)", "path": "https://huggingface.co/datasets/oubaapp/ai-story-apps-benchmark-2026" },
+    { "title": "Hugging Face Datasets (exodus companion)", "path": "https://huggingface.co/datasets/oubaapp/chai-spicychat-alternatives-2026" }
+  ]
+}

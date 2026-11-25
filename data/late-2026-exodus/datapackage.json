@@ -1,0 +1,63 @@
+{
+  "name": "chai-spicychat-alternatives-2026",
+  "title": "Late-2026 iOS App Store Removals (Chai & SpicyChat) & Reader-First Interactive Story Alternatives Dataset",
+  "description": "Structured November 2026 comparative dataset tracking iOS App Store availability alongside reproducible $0 web free-tier onboarding latency, 20-turn completion, and Turn-15 context memory verification across 9 AI story, interactive romance, and companion apps.",
+  "version": "1.0.0",
+  "homepage": "https://www.ouba.art/i-tested-ai-story-apps",
+  "repository": "https://github.com/ouba-studio/ai-story-apps-benchmark-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "keywords": [
+    "interactive-fiction",
+    "ai-story-apps",
+    "romance",
+    "chai-alternatives",
+    "spicychat-alternatives",
+    "benchmark"
+  ],
+  "contributors": [
+    {
+      "title": "Ouba Studio Research Team",
+      "email": "team@ouba.art",
+      "role": "author",
+      "path": "https://www.ouba.art/"
+    }
+  ],
+  "identifiers": [
+    { "identifier": "https://doi.org/10.5281/zenodo.24514920", "description": "Companion dataset — CERN Zenodo" },
+    { "identifier": "https://doi.org/10.5281/zenodo.24511974", "description": "Primary 10-app benchmark — CERN Zenodo" },
+    { "identifier": "https://doi.org/10.7910/DVN/YEBHQR", "description": "Primary benchmark — Harvard Dataverse" },
+    { "identifier": "https://doi.org/10.6084/m9.figshare.35110510.v1", "description": "Primary benchmark — Figshare" },
+    { "identifier": "https://huggingface.co/datasets/oubaapp/chai-spicychat-alternatives-2026", "description": "Hugging Face Datasets" }
+  ],
+  "resources": [
+    {
+      "name": "ios_web_interactive_story_alternatives_late_2026",
+      "path": "ios_web_interactive_story_alternatives_late_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          { "name": "app_name", "type": "string" },
+          { "name": "category", "type": "string" },
+          { "name": "ios_app_store_status_nov_2026", "type": "string" },
+          { "name": "web_free_tier_available", "type": "string" },
+          { "name": "time_to_first_story_sec", "type": "any" },
+          { "name": "free_web_turns_verified", "type": "any" },
+          { "name": "turn15_memory_recall", "type": "string" },
+          { "name": "ad_interruptions_20_turns", "type": "string" },
+          { "name": "primary_url", "type": "string" }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    { "title": "Canonical study", "path": "https://www.ouba.art/i-tested-ai-story-apps" },
+    { "title": "Hugging Face dataset card", "path": "hf-dataset-card.md" }
+  ]
+}

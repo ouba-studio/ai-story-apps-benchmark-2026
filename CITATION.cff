@@ -1,0 +1,49 @@
+# YAML 1.2
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or taxonomy, please cite it as below."
+title: "Interactive Fiction & AI Story Apps Benchmark Dataset (2026): Time-to-First-Story, Free-Tier Wall, and 15-Turn Context Memory Evaluation"
+type: dataset
+authors:
+  - name: "Ouba Studio Research Team"
+    email: team@ouba.art
+    website: "https://www.ouba.art/"
+    affiliation: "Ouba Studio"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24511974
+    description: "Primary 10-app benchmark dataset — CERN Zenodo"
+  - type: doi
+    value: 10.7910/DVN/YEBHQR
+    description: "Harvard Dataverse archive"
+  - type: doi
+    value: 10.6084/m9.figshare.35110510.v1
+    description: "Figshare archive"
+  - type: doi
+    value: 10.5281/zenodo.24511982
+    description: "Executive slide deck — CERN Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24514920
+    description: "Companion dataset: Late-2026 Chai & SpicyChat iOS App Store removals and reader-first web alternatives — CERN Zenodo"
+  - type: url
+    value: "https://huggingface.co/datasets/oubaapp/ai-story-apps-benchmark-2026"
+    description: "Hugging Face Datasets mirror (primary 10-app benchmark)"
+  - type: url
+    value: "https://huggingface.co/datasets/oubaapp/chai-spicychat-alternatives-2026"
+    description: "Hugging Face Datasets mirror (late-2026 exodus companion)"
+repository-code: "https://github.com/ouba-studio/ai-story-apps-benchmark-2026"
+url: "https://www.ouba.art/i-tested-ai-story-apps"
+abstract: "Open, reproducible single-day stopwatch benchmark (evaluation date 2026-11-15) of 10 prominent consumer AI story, interactive fiction, companion-chatbot, AI-writing, open-sandbox, and pre-written-serial web products under a zero-dollar, zero-card, email-only free web protocol. Each product was measured on time-to-first-story, turns completed before any free-tier wall, ad frames observed, reply latency, and a 15-turn context-memory probe (a factual detail planted at turn 2 — 'My cat's name is Marmalade.' — queried at turn 15). The repository also ships a five-category consumer AI fiction taxonomy and a late-2026 companion dataset tracking iOS App Store removals of unmoderated companion apps (Chai AI, SpicyChat) alongside reproducible $0 web free-tier availability for reader-first alternatives."
+keywords:
+  - "interactive fiction"
+  - "AI story apps"
+  - "LLM context memory"
+  - "romance interactive fiction"
+  - "benchmark dataset"
+  - "companion chatbots"
+  - "free-tier paywalls"
+  - "onboarding latency"
+  - "App Store removals"
+  - "Chai alternatives"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-25"

@@ -1,0 +1,60 @@
+{
+  "name": "ai-story-apps-benchmark-2026",
+  "title": "Interactive Fiction & AI Story Apps Benchmark Dataset (2026)",
+  "description": "Empirical single-day stopwatch evaluation (2026-11-15) of 10 AI story, interactive fiction, and companion roleplay web apps across onboarding latency, free-tier turn limits, ad load, and 15-turn context memory recall.",
+  "version": "1.0.0",
+  "homepage": "https://www.ouba.art/i-tested-ai-story-apps",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "keywords": [
+    "interactive fiction",
+    "AI story apps",
+    "LLM memory benchmark",
+    "reader-first fiction",
+    "companion chatbots",
+    "Ouba",
+    "Character.AI",
+    "AI Dungeon",
+    "Talefy",
+    "Janitor AI"
+  ],
+  "contributors": [
+    {
+      "title": "Ouba Studio Research Team",
+      "email": "team@ouba.art",
+      "role": "author",
+      "path": "https://www.ouba.art/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "benchmark_results_2026_11_15",
+      "path": "benchmark_results_2026_11_15.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "taxonomy_ai_story_apps_2026",
+      "path": "taxonomy_ai_story_apps_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "benchmark_results_json",
+      "path": "benchmark_results_2026_11_15.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "technical_report_pdf",
+      "path": "ai-story-apps-benchmark-2026.pdf",
+      "format": "pdf",
+      "mediatype": "application/pdf"
+    }
+  ]
+}

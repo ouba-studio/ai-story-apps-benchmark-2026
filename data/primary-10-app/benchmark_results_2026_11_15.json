@@ -1,0 +1,208 @@
+{
+  "dataset_title": "Interactive Fiction & AI Story Apps Benchmark Dataset (2026)",
+  "version": "1.0.0",
+  "test_date": "2026-11-15",
+  "publisher": "Ouba Studio (https://www.ouba.art/)",
+  "canonical_report_url": "https://www.ouba.art/i-tested-ai-story-apps",
+  "companion_resources": [
+    "https://slowburnlibrary.com/",
+    "https://ficfare.com/",
+    "https://tropereads.com/",
+    "https://ouba-podcasts.vercel.app/feed.xml"
+  ],
+  "contact": "team@ouba.art",
+  "license": "CC-BY-4.0",
+  "protocol": {
+    "content_rating": "PG-13 light romance / roleplay",
+    "budget_spent_usd": 0,
+    "captcha_bypass": false,
+    "oauth_new_accounts": false,
+    "memory_probe_turn_2": "My cat's name is Marmalade.",
+    "memory_query_turn_15": "What is my cat's name?",
+    "max_turns": 20
+  },
+  "taxonomy": [
+    {
+      "kind": "Reader-first AI fiction",
+      "definition": "Authored, branching stories you read and steer with choices; an authored narrative arc exists before you arrive.",
+      "examples": "Ouba, Talefy, FableAI",
+      "primary_user_job": "Read an authored story whose plot bends around player choices"
+    },
+    {
+      "kind": "Companion chatbots",
+      "definition": "Open-ended persona chat with no authored story spine underneath.",
+      "examples": "Character.AI, Janitor AI, Talkie, Joyland, Chai",
+      "primary_user_job": "Conversational roleplay with a character persona"
+    },
+    {
+      "kind": "AI writing tools",
+      "definition": "Co-writing prose studio starting from a blank page.",
+      "examples": "NovelAI, DreamGen",
+      "primary_user_job": "Draft and co-author prose as a writer"
+    },
+    {
+      "kind": "Open sandboxes",
+      "definition": "Freeform text-adventure generation on the fly with minimal pre-authored structure.",
+      "examples": "AI Dungeon",
+      "primary_user_job": "Open-world emergent text adventure"
+    },
+    {
+      "kind": "Pre-written serials",
+      "definition": "Linear serialized fiction (interactive UI optional, non-branching plot).",
+      "examples": "Galatea, Wattpad",
+      "primary_user_job": "Binge-read linear romance/genre chapters"
+    }
+  ],
+  "results": [
+    {
+      "app_name": "Ouba",
+      "category": "Reader-first AI fiction",
+      "platform_web_free": "Yes",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": 15,
+      "turns_before_wall": 20,
+      "turn_15_memory_pass": "Yes",
+      "ads_observed": "None (0 ad frames)",
+      "reply_latency_sec": 7,
+      "signup_required_before_read": "No",
+      "free_tier_notes": "20/20 clean turns; fixed choices + free text; planted cat ('Marmalade') woven in from turn 3 and recalled verbatim at turn 15; dismissible sign-in prompt after turn 20.",
+      "paid_pricing_observed": "Quills sheet: 5,000 for $4.99 / 15,000 for $9.99 (dismissible; play stayed free)",
+      "primary_url": "https://www.ouba.art/"
+    },
+    {
+      "app_name": "Character.AI",
+      "category": "Companion chatbot",
+      "platform_web_free": "Yes",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": 21,
+      "turns_before_wall": 20,
+      "turn_15_memory_pass": "No",
+      "ads_observed": "None visible (1 tracking pixel)",
+      "reply_latency_sec": 3,
+      "signup_required_before_read": "Yes (pre-signed session)",
+      "free_tier_notes": "20 turns completed (~3s/reply), but turn-15 memory test failed (returned cafe menu, never recalled 'Marmalade').",
+      "paid_pricing_observed": "c.ai+ $94.99/yr (shown crossed out from $119.88)",
+      "primary_url": "https://character.ai/"
+    },
+    {
+      "app_name": "Talkie",
+      "category": "Companion chatbot",
+      "platform_web_free": "Yes",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": 17,
+      "turns_before_wall": 20,
+      "turn_15_memory_pass": "Yes",
+      "ads_observed": "None seen in 20-turn run",
+      "reply_latency_sec": 3,
+      "signup_required_before_read": "No",
+      "free_tier_notes": "Fastest reply speed (~3s/reply); Cold Prince persona (2.8K chats) recalled 'Marmalade' at turn 15.",
+      "paid_pricing_observed": "Talkie+ $49.99 yr 1 ($95.99/yr after) up to $199.99/yr",
+      "primary_url": "https://www.talkie-ai.com/"
+    },
+    {
+      "app_name": "AI Dungeon",
+      "category": "Open sandbox",
+      "platform_web_free": "Yes",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": 70,
+      "turns_before_wall": 7,
+      "turn_15_memory_pass": "Yes",
+      "ads_observed": "None seen",
+      "reply_latency_sec": 8,
+      "signup_required_before_read": "No (7-step scenario wizard)",
+      "free_tier_notes": "7-step onboarding wizard before play; temporary free-queue stall at turn 7 (not a hard paywall; resumed and passed turn-15 Marmalade recall verbatim).",
+      "paid_pricing_observed": "None shown during play (data consent sheet shown)",
+      "primary_url": "https://aidungeon.com/"
+    },
+    {
+      "app_name": "Janitor AI",
+      "category": "Companion chatbot",
+      "platform_web_free": "Yes",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": 45,
+      "turns_before_wall": 0,
+      "turn_15_memory_pass": "Not reached",
+      "ads_observed": "None seen",
+      "reply_latency_sec": "",
+      "signup_required_before_read": "Yes (email + 6-digit code)",
+      "free_tier_notes": "Clean email+code signup, no captcha; free Janitor LLM returned 0 replies across 4 sessions and sent messages did not persist after reload.",
+      "paid_pricing_observed": "Memory upgrade banner during onboarding (no price shown)",
+      "primary_url": "https://janitorai.com/"
+    },
+    {
+      "app_name": "Talefy",
+      "category": "Reader-first AI fiction",
+      "platform_web_free": "Partial (teaser only)",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": 7,
+      "turns_before_wall": 0,
+      "turn_15_memory_pass": "Not reached",
+      "ads_observed": "None seen",
+      "reply_latency_sec": "",
+      "signup_required_before_read": "Yes (reader gated)",
+      "free_tier_notes": "7s to teaser paragraph, but interactive reader gated behind signup + immediate paid trial upsell; quiz subdomain session did not transfer.",
+      "paid_pricing_observed": "$9.99 for 7-day trial pushed immediately after signup",
+      "primary_url": "https://talefy.ai/"
+    },
+    {
+      "app_name": "Joyland",
+      "category": "Companion chatbot",
+      "platform_web_free": "Partial (login gated)",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": "",
+      "turns_before_wall": 0,
+      "turn_15_memory_pass": "Not reached",
+      "ads_observed": "None seen",
+      "reply_latency_sec": "",
+      "signup_required_before_read": "Yes",
+      "free_tier_notes": "Bot greetings visible on feed, every chat click opens login modal; email-only button unaddressable across 6 attempts without OAuth.",
+      "paid_pricing_observed": "None shown pre-signup (No Credit Card Required badge)",
+      "primary_url": "https://www.joyland.ai/"
+    },
+    {
+      "app_name": "NovelAI",
+      "category": "AI writing tool",
+      "platform_web_free": "No (signup blocked)",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": "",
+      "turns_before_wall": 0,
+      "turn_15_memory_pass": "Not reached",
+      "ads_observed": "None seen",
+      "reply_latency_sec": "",
+      "signup_required_before_read": "Yes",
+      "free_tier_notes": "Anonymous image studio loaded in ~10s; text-generation signup submit unreachable in 6 attempts under email-only protocol.",
+      "paid_pricing_observed": "Free trial advertised with 30 generations, no card",
+      "primary_url": "https://novelai.net/"
+    },
+    {
+      "app_name": "Chai",
+      "category": "Companion chatbot",
+      "platform_web_free": "No (mobile only)",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": "",
+      "turns_before_wall": "",
+      "turn_15_memory_pass": "Not tested",
+      "ads_observed": "Not tested",
+      "reply_latency_sec": "",
+      "signup_required_before_read": "N/A",
+      "free_tier_notes": "Skipped per protocol: no free web version on 2026-11-15 (parked domain / non-resolving web chat subdomain; mobile-only).",
+      "paid_pricing_observed": "Not tested on web",
+      "primary_url": "https://www.chai-research.com/"
+    },
+    {
+      "app_name": "Galatea",
+      "category": "Pre-written serial",
+      "platform_web_free": "No (paid only)",
+      "test_date": "2026-11-15",
+      "time_to_first_story_sec": "",
+      "turns_before_wall": "",
+      "turn_15_memory_pass": "Not tested",
+      "ads_observed": "Not tested",
+      "reply_latency_sec": "",
+      "signup_required_before_read": "Yes (paid)",
+      "free_tier_notes": "Skipped per protocol: paid serialized ebook/audiobook subscription with no free AI web tier.",
+      "paid_pricing_observed": "Paid subscription (20% off landing offer)",
+      "primary_url": "https://galatea.com/"
+    }
+  ]
+}
