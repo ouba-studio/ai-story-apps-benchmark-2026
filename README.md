@@ -212,6 +212,22 @@ Machine-readable metadata: [`CITATION.cff`](./CITATION.cff) · Frictionless desc
 - **Companion reading guides** — https://slowburnlibrary.com/ · https://ficfare.com/
 - **Audio companion series (podcast RSS)** — https://ouba-podcasts.vercel.app/feed.xml
 
+---
+
+## Wave 7 Research Ecosystem, Interactive Spaces & MCP Server (Updated Nov 27, 2026)
+
+| Surface | URL |
+| :--- | :--- |
+| **Hugging Face Interactive Space** | https://huggingface.co/spaces/oubaapp/ai-story-benchmark-explorer |
+| **Reproducible Google Colab Notebook** | https://colab.research.google.com/github/ouba-studio/ai-story-apps-benchmark-2026/blob/main/notebooks/state_drift_analysis_notebook.ipynb |
+| **Native Interactive Explorer (`ouba.art`)** | https://www.ouba.art/tools/benchmark-explorer |
+| **CodePen Live Benchmark & Kernel Demo** | https://codepen.io/bigmakdonald/pen/bNWmgpq |
+| **MIT MCP Server (`branching-story-mcp`)** | [GitHub](https://github.com/ouba-studio/branching-story-mcp) · [PyPI](https://pypi.org/project/branching-story-mcp/) · [JSR](https://jsr.io/@ouba-studio/branching-story-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=branching-story-mcp) · [Glama (A-rated)](https://glama.ai/mcp/servers/ouba-studio/branching-story-mcp) |
+| **Preprint DOIs (6-page technical paper)** | [Zenodo `10.5281/zenodo.24549412`](https://doi.org/10.5281/zenodo.24549412) · [Figshare `10.6084/m9.figshare.35126743`](https://doi.org/10.6084/m9.figshare.35126743) · [Knowledge Commons `10.17613/rmr3y-hgk56`](https://doi.org/10.17613/rmr3y-hgk56) |
+| **Documentation & Forge Mirrors** | [Read the Docs](https://branching-story-kit.readthedocs.io/en/latest/) · [Bitbucket](https://bitbucket.org/ouba-studio/branching-story-kit/src/main/) · [StackBlitz](https://stackblitz.com/github/ouba-studio/branching-story-kit) |
+| **Decks & Publications** | [SpeakerDeck](https://speakerdeck.com/oubastudio/ouba-2026-ai-story-benchmark-report) · [Gamma](https://gamma.app/docs/State-Drift-in-Consumer-LLM-Interactive-Fiction-2026-Benchmark-6ay5mn0yd27dlb8) · [Substack](https://oubastudio.substack.com/p/why-consumer-ai-story-apps-forget) · [DEV.to](https://dev.to/oubastudio/shipping-a-zero-dependency-story-state-kernel-across-pypi-jsr-hugging-face-spaces-and-the-model-410c) · [Hashnode](https://oubastudio.hashnode.dev/shipping-a-zero-dependency-story-state-kernel-across-pypi-jsr-hugging-face-spaces-and-the-model-context-protocol-mcp) |
+| **Knowledge Graph Identity** | [Wikidata Q140090475](https://www.wikidata.org/wiki/Q140090475) |
+
 ## Disclosure & license
 
 This benchmark was conducted and published openly by the **Ouba Studio Research Team** ([ouba.art](https://www.ouba.art/)). Ouba Studio builds [Ouba](https://www.ouba.art/), which is one of the products evaluated; the protocol, timestamps, and raw rows are published so every observation can be independently replicated. No sponsorships, affiliate links, or arbitrary numerical star scores were used.
