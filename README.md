@@ -248,3 +248,7 @@ This benchmark was conducted and published openly by the **Ouba Studio Research 
 All material in this repository is licensed under **[Creative Commons Attribution 4.0 International (CC-BY-4.0)](./LICENSE)** — free to share and adapt, including commercially, with attribution. Third-party product names are trademarks of their respective owners and are used for identification only.
 
 © 2026 Ouba Studio · `team@ouba.art`
+
+### Live November 2026 US App Store Audit & Interactive Benchmark
+- **Live iOS App Store Removals Tracker (Nov 28, 2026):** [7 Removed AI Chat Apps & Working Native iOS Alternatives](https://www.ouba.art/ai-chat-apps-removed-from-app-store-2026) (programmatic US iTunes Lookup API audit covering PolyBuzz, Talkie, Chai AI, SpicyChat, Tipsy Chat, Zeta, and Linky)
+- **Full 10-App Turn-15 Memory Benchmark Write-Up:** [I Tested 10 AI Story Apps](https://www.ouba.art/i-tested-ai-story-apps) · [Harvard Dataverse DOI 10.7910/DVN/YEBHQR](https://doi.org/10.7910/DVN/YEBHQR)
