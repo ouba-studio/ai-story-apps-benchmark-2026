@@ -10,6 +10,11 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-1f8dcc?style=flat-square)](./LICENSE)
 [![Evaluated](https://img.shields.io/badge/evaluated-2026--11--15-c084fc?style=flat-square)](https://www.ouba.art/i-tested-ai-story-apps)
 [![Apps benchmarked](https://img.shields.io/badge/apps%20benchmarked-10-22c55e?style=flat-square)](./data/primary-10-app/benchmark_results_2026_11_15.csv)
+[![GitLab mirror](https://img.shields.io/badge/GitLab-mirror-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/ouba-studio/ai-story-apps-benchmark-2026)
+[![branching-story-kit on GitLab](https://img.shields.io/badge/GitLab-branching--story--kit-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/ouba-studio/branching-story-kit)
+[![branching-story-mcp on GitLab](https://img.shields.io/badge/GitLab-branching--story--mcp-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/ouba-studio/branching-story-mcp)
+[![SourceForge mirror — ouba-story-kit](https://img.shields.io/badge/SourceForge-ouba--story--kit-2b6cb0?style=flat-square&logo=sourceforge&logoColor=white)](https://sourceforge.net/projects/ouba-story-kit/)
+[![Spotify — Reader-First podcast](https://img.shields.io/badge/Spotify-Reader--First%20podcast-1DB954?style=flat-square&logo=spotify&logoColor=white)](https://open.spotify.com/show/1w0GB08z1B7YwBXMtraDS3)
 
 **Canonical study:** **[I Tested the AI Story Apps (2026)](https://www.ouba.art/i-tested-ai-story-apps)**
 **Publisher:** [Ouba Studio](https://www.ouba.art/) (`team@ouba.art`) · **Evaluation date:** `2026-11-15` · **License:** [CC-BY-4.0](./LICENSE)
@@ -24,6 +29,11 @@
 | Hugging Face Datasets — primary | https://huggingface.co/datasets/oubaapp/ai-story-apps-benchmark-2026 |
 | Hugging Face Datasets — exodus companion | https://huggingface.co/datasets/oubaapp/chai-spicychat-alternatives-2026 |
 | Interactive benchmark site | https://ai-story-benchmark-2026.vercel.app/ |
+| GitLab mirror — this dataset repository | https://gitlab.com/ouba-studio/ai-story-apps-benchmark-2026 |
+| GitLab mirrors — companion repositories | https://gitlab.com/ouba-studio/branching-story-kit · https://gitlab.com/ouba-studio/branching-story-mcp |
+| SourceForge mirror — reference engine (MIT) | https://sourceforge.net/projects/ouba-story-kit/ |
+| MCP server directory listing | https://mcpservers.org/servers/ouba-studio/branching-story-mcp · [Glama (rated A)](https://glama.ai/mcp/servers/ouba-studio/branching-story-mcp) |
+| Reader-First podcast (Spotify) | https://open.spotify.com/show/1w0GB08z1B7YwBXMtraDS3 |
 
 ---
 
@@ -207,10 +217,12 @@ Machine-readable metadata: [`CITATION.cff`](./CITATION.cff) · Frictionless desc
 - **Canonical web report** — https://www.ouba.art/i-tested-ai-story-apps
 - **Interactive benchmark site** — https://ai-story-benchmark-2026.vercel.app/
 - **Hugging Face Datasets** — [oubaapp/ai-story-apps-benchmark-2026](https://huggingface.co/datasets/oubaapp/ai-story-apps-benchmark-2026) · [oubaapp/chai-spicychat-alternatives-2026](https://huggingface.co/datasets/oubaapp/chai-spicychat-alternatives-2026)
-- **Open-source reference engine** — [`@ouba-studio/branching-story-kit`](https://github.com/ouba-studio/branching-story-kit) (MIT) · Zenodo [10.5281/zenodo.24514910](https://doi.org/10.5281/zenodo.24514910) · playable demo [*The Midnight Bookshop*](https://ouba-art.itch.io/the-midnight-bookshop)
+- **Open-source reference engine** — [`@ouba-studio/branching-story-kit`](https://github.com/ouba-studio/branching-story-kit) (MIT) · Zenodo [10.5281/zenodo.24514910](https://doi.org/10.5281/zenodo.24514910) · playable demo [*The Midnight Bookshop*](https://ouba-art.itch.io/the-midnight-bookshop) · mirrors: [GitLab](https://gitlab.com/ouba-studio/branching-story-kit) · [SourceForge](https://sourceforge.net/projects/ouba-story-kit/)
+- **GitLab mirror of this repository** — https://gitlab.com/ouba-studio/ai-story-apps-benchmark-2026 (public, same `main` history) · MCP server mirror: https://gitlab.com/ouba-studio/branching-story-mcp
 - **Play reader-first interactive fiction free** — [Ouba](https://www.ouba.art/) (web · iOS · Android)
 - **Companion reading guides** — https://slowburnlibrary.com/ · https://ficfare.com/
-- **Audio companion series (podcast RSS)** — https://ouba-podcasts.vercel.app/feed.xml
+- **Audio companion series (podcast RSS)** — https://ouba-podcasts.vercel.app/feed.xml · [Spotify](https://open.spotify.com/show/1w0GB08z1B7YwBXMtraDS3) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/reader-first-interactive-romance-ai-story-apps/id6838824693)
+- **Romance-trope reading guides (each publishes this table's memory column in context)** — [Dark romance interactive story app](https://www.ouba.art/dark-romance-interactive-story-app) · [Enemies-to-lovers interactive stories](https://www.ouba.art/enemies-to-lovers-interactive-stories) · [Romantasy interactive story app](https://www.ouba.art/romantasy-interactive-story-app) · [Mafia romance interactive story app](https://www.ouba.art/mafia-romance-interactive-story-app) · [Slow-burn interactive romance app](https://www.ouba.art/slow-burn-interactive-romance-app) · [AI otome game for iOS](https://www.ouba.art/ai-otome-game-ios)
 
 ---
 
@@ -222,9 +234,10 @@ Machine-readable metadata: [`CITATION.cff`](./CITATION.cff) · Frictionless desc
 | **Reproducible Google Colab Notebook** | https://colab.research.google.com/github/ouba-studio/ai-story-apps-benchmark-2026/blob/main/notebooks/state_drift_analysis_notebook.ipynb |
 | **Native Interactive Explorer (`ouba.art`)** | https://www.ouba.art/tools/benchmark-explorer |
 | **CodePen Live Benchmark & Kernel Demo** | https://codepen.io/bigmakdonald/pen/bNWmgpq |
-| **MIT MCP Server (`branching-story-mcp`)** | [GitHub](https://github.com/ouba-studio/branching-story-mcp) · [PyPI](https://pypi.org/project/branching-story-mcp/) · [JSR](https://jsr.io/@ouba-studio/branching-story-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=branching-story-mcp) · [Glama (A-rated)](https://glama.ai/mcp/servers/ouba-studio/branching-story-mcp) |
+| **MIT MCP Server (`branching-story-mcp`)** | [GitHub](https://github.com/ouba-studio/branching-story-mcp) · [PyPI](https://pypi.org/project/branching-story-mcp/) · [JSR](https://jsr.io/@ouba-studio/branching-story-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=branching-story-mcp) · [Glama (A-rated)](https://glama.ai/mcp/servers/ouba-studio/branching-story-mcp) · [mcpservers.org](https://mcpservers.org/servers/ouba-studio/branching-story-mcp) |
+| **GitLab DR 92 Mirrors** | [this dataset repository](https://gitlab.com/ouba-studio/ai-story-apps-benchmark-2026) · [branching-story-kit](https://gitlab.com/ouba-studio/branching-story-kit) · [branching-story-mcp](https://gitlab.com/ouba-studio/branching-story-mcp) |
 | **Preprint DOIs (6-page technical paper)** | [Zenodo `10.5281/zenodo.24549412`](https://doi.org/10.5281/zenodo.24549412) · [Figshare `10.6084/m9.figshare.35126743`](https://doi.org/10.6084/m9.figshare.35126743) · [Knowledge Commons `10.17613/rmr3y-hgk56`](https://doi.org/10.17613/rmr3y-hgk56) |
-| **Documentation & Forge Mirrors** | [Read the Docs](https://branching-story-kit.readthedocs.io/en/latest/) · [Bitbucket](https://bitbucket.org/ouba-studio/branching-story-kit/src/main/) · [StackBlitz](https://stackblitz.com/github/ouba-studio/branching-story-kit) |
+| **Documentation & Forge Mirrors** | [Read the Docs](https://branching-story-kit.readthedocs.io/en/latest/) · [Bitbucket](https://bitbucket.org/ouba-studio/branching-story-kit/src/main/) · [SourceForge](https://sourceforge.net/projects/ouba-story-kit/) · [StackBlitz](https://stackblitz.com/github/ouba-studio/branching-story-kit) |
 | **Decks & Publications** | [SpeakerDeck](https://speakerdeck.com/oubastudio/ouba-2026-ai-story-benchmark-report) · [Gamma](https://gamma.app/docs/State-Drift-in-Consumer-LLM-Interactive-Fiction-2026-Benchmark-6ay5mn0yd27dlb8) · [Substack](https://oubastudio.substack.com/p/why-consumer-ai-story-apps-forget) · [DEV.to](https://dev.to/oubastudio/shipping-a-zero-dependency-story-state-kernel-across-pypi-jsr-hugging-face-spaces-and-the-model-410c) · [Hashnode](https://oubastudio.hashnode.dev/shipping-a-zero-dependency-story-state-kernel-across-pypi-jsr-hugging-face-spaces-and-the-model-context-protocol-mcp) |
 | **Knowledge Graph Identity** | [Wikidata Q140090475](https://www.wikidata.org/wiki/Q140090475) |
 
